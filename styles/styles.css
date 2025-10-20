@@ -1,0 +1,72 @@
+body {
+  background-color: powderblue;
+}
+h1 {
+  color: blue;
+}
+p {
+  color: red;
+}
+/* --- Estilos del menú de navegación --- */
+nav {
+  background-color: #004aad; /* azul institucional */
+  padding: 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  justify-content: center;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a:link,
+nav ul li a:visited {
+  color: white;
+  background-color: #004aad;
+  padding: 15px 30px;
+  display: inline-block;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: #f44336;
+}
+
+nav ul li a:active {
+  background-color: #c62828;
+}
+
+.container {
+  width: 85%;                     
+  max-width: 1200px;             
+  margin: 40px auto;              /* centrado horizontal + separación arriba/abajo */
+  background-color: #ffffff;      /* fondo blanco */
+  padding: 30px;                  /* espacio interno */
+  border-radius: 15px;           
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); 
+}
+.container p {
+  line-height: 1.6;               
+  text-align: justify;            
+  color: #333;
+}
+
+.body footer  {
+  background-color: #004aad; /* azul institucional */
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
